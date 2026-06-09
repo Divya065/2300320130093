@@ -1,0 +1,248 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sharm\\source\\repos\\Test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|c:\\users\\sharm\\source\\repos\\test\\test\\services\\externalapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|solutionrelative:test\\services\\externalapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|c:\\users\\sharm\\source\\repos\\test\\test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|solutionrelative:test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|c:\\users\\sharm\\source\\repos\\test\\test\\controllers\\schedulercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|solutionrelative:test\\controllers\\schedulercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|c:\\users\\sharm\\source\\repos\\test\\test\\services\\schedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|solutionrelative:test\\services\\schedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|c:\\users\\sharm\\source\\repos\\test\\test\\services\\prioritynotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|solutionrelative:test\\services\\prioritynotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|c:\\users\\sharm\\source\\repos\\test\\test\\controllers\\notificatincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|solutionrelative:test\\controllers\\notificatincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|c:\\users\\sharm\\source\\repos\\test\\test\\middleware\\loggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|solutionrelative:test\\middleware\\loggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|c:\\users\\sharm\\source\\repos\\test\\test\\docs\\notification_system_design.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|solutionrelative:test\\docs\\notification_system_design.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|c:\\users\\sharm\\source\\repos\\test\\test\\models\\depotresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|solutionrelative:test\\models\\depotresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|c:\\users\\sharm\\source\\repos\\test\\test\\models\\notificationmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|solutionrelative:test\\models\\notificationmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|c:\\users\\sharm\\source\\repos\\test\\test\\models\\vehicletask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|solutionrelative:test\\models\\vehicletask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|c:\\users\\sharm\\source\\repos\\test\\test\\models\\depot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|solutionrelative:test\\models\\depot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|c:\\users\\sharm\\source\\repos\\test\\test\\test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DAC10918-77B9-42D6-B890-2E81F57F7F39}|Test\\Test.csproj|solutionrelative:test\\test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NotificatinController.cs",
+              "DocumentMoniker": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Controllers\\NotificatinController.cs",
+              "RelativeDocumentMoniker": "Test\\Controllers\\NotificatinController.cs",
+              "ToolTip": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Controllers\\NotificatinController.cs",
+              "RelativeToolTip": "Test\\Controllers\\NotificatinController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwC4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T06:46:52.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExternalApiService.cs",
+              "DocumentMoniker": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Services\\ExternalApiService.cs",
+              "RelativeDocumentMoniker": "Test\\Services\\ExternalApiService.cs",
+              "ToolTip": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Services\\ExternalApiService.cs*",
+              "RelativeToolTip": "Test\\Services\\ExternalApiService.cs*",
+              "ViewState": "AgIAABcAAAAAAAAAAAAUwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T06:38:46.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SchedulerService.cs",
+              "DocumentMoniker": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Services\\SchedulerService.cs",
+              "RelativeDocumentMoniker": "Test\\Services\\SchedulerService.cs",
+              "ToolTip": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Services\\SchedulerService.cs",
+              "RelativeToolTip": "Test\\Services\\SchedulerService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAmwCsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T06:39:49.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PriorityNotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Services\\PriorityNotificationService.cs",
+              "RelativeDocumentMoniker": "Test\\Services\\PriorityNotificationService.cs",
+              "ToolTip": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Services\\PriorityNotificationService.cs",
+              "RelativeToolTip": "Test\\Services\\PriorityNotificationService.cs",
+              "ViewState": "AgIAABkAAABAZmZmZmYswBgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T06:44:33.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SchedulerController.cs",
+              "DocumentMoniker": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Controllers\\SchedulerController.cs",
+              "RelativeDocumentMoniker": "Test\\Controllers\\SchedulerController.cs",
+              "ToolTip": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Controllers\\SchedulerController.cs",
+              "RelativeToolTip": "Test\\Controllers\\SchedulerController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwCYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T06:46:25.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Program.cs",
+              "RelativeDocumentMoniker": "Test\\Program.cs",
+              "ToolTip": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Program.cs",
+              "RelativeToolTip": "Test\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T06:47:22.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoggingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Middleware\\LoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "Test\\Middleware\\LoggingMiddleware.cs",
+              "ToolTip": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Middleware\\LoggingMiddleware.cs",
+              "RelativeToolTip": "Test\\Middleware\\LoggingMiddleware.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T06:31:17.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Notification_system_design.md",
+              "DocumentMoniker": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Docs\\Notification_system_design.md",
+              "RelativeDocumentMoniker": "Test\\Docs\\Notification_system_design.md",
+              "ToolTip": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Docs\\Notification_system_design.md",
+              "RelativeToolTip": "Test\\Docs\\Notification_system_design.md",
+              "ViewState": "AgIAAC8BAAAAAAAAAAAAAC8BAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-09T07:22:43.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DepotResponse.cs",
+              "DocumentMoniker": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Models\\DepotResponse.cs",
+              "RelativeDocumentMoniker": "Test\\Models\\DepotResponse.cs",
+              "ToolTip": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Models\\DepotResponse.cs",
+              "RelativeToolTip": "Test\\Models\\DepotResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T06:54:48.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NotificationModel.cs",
+              "DocumentMoniker": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Models\\NotificationModel.cs",
+              "RelativeDocumentMoniker": "Test\\Models\\NotificationModel.cs",
+              "ToolTip": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Models\\NotificationModel.cs",
+              "RelativeToolTip": "Test\\Models\\NotificationModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T06:53:58.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Depot.cs",
+              "DocumentMoniker": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Models\\Depot.cs",
+              "RelativeDocumentMoniker": "Test\\Models\\Depot.cs",
+              "ToolTip": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Models\\Depot.cs",
+              "RelativeToolTip": "Test\\Models\\Depot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T06:37:30.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VehicleTask.cs",
+              "DocumentMoniker": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Models\\VehicleTask.cs",
+              "RelativeDocumentMoniker": "Test\\Models\\VehicleTask.cs",
+              "ToolTip": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Models\\VehicleTask.cs",
+              "RelativeToolTip": "Test\\Models\\VehicleTask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T06:37:48.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Test.csproj",
+              "DocumentMoniker": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Test.csproj",
+              "RelativeDocumentMoniker": "Test\\Test.csproj",
+              "ToolTip": "C:\\Users\\sharm\\source\\repos\\Test\\Test\\Test.csproj",
+              "RelativeToolTip": "Test\\Test.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-09T06:27:16.22Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
